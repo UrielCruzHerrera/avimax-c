@@ -1,0 +1,46 @@
+window.app-window {
+    background: linear-gradient(180deg, #f4f6fb, #dfe7f4);
+}
+
+label.app-title {
+    font-size: 30px;
+    font-weight: 800;
+    color: #203070;
+}
+
+label.top-info {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222222;
+}
+
+frame.metric-card {
+    background: #f6f1ec;
+    border-radius: 16px;
+    border: 1px solid #ddd6cf;
+    padding: 8px;
+}
+
+label.metric-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222222;
+}
+
+label.metric-value {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+label.status-label {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+button.menu-btn {
+    background: #f2ede8;
+    border-radius: 16px;
+    border: 1px solid #d4cdc4;
+    padding: 8px 18px;
+    font-weight: 700;
+}
